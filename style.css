@@ -1,0 +1,81 @@
+/* O Bootstrap cuida do grid e dos componentes; aqui fica só a identidade. */
+
+:root {
+    --cor-primaria: #263b35;
+    --cor-primaria-clara: #426b59;
+    --cor-preco: #287653;
+    --cor-dourado: #d49b32;
+    --cor-fundo: #f5f5f5;
+    --cor-fundo-contato: #e8eee9;
+    --cor-texto: #333333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+header,
+footer {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+header p {
+    color: #d1e3d8;
+}
+
+h2,
+.card-title {
+    color: var(--cor-primaria);
+    font-weight: 700;
+}
+
+#contato {
+    background-color: var(--cor-fundo-contato);
+}
+
+#contato a {
+    color: var(--cor-preco);
+}
+
+/* ===== Planos ===== */
+.preco {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--cor-preco);
+}
+
+.preco span {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: #666666;
+}
+
+.card li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* O plano do meio em destaque: borda dourada pela variável do card */
+.plano-destaque {
+    --bs-card-border-width: 3px;
+    --bs-card-border-color: var(--cor-dourado);
+}
+
+/* Texto escuro sobre o dourado: o branco não dava contraste */
+.badge-mais-vendido {
+    background-color: var(--cor-dourado);
+    color: var(--cor-primaria);
+}
+
+/* ===== Botão na cor da Marina ===== */
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria-clara);
+    --bs-btn-hover-border-color: var(--cor-primaria-clara);
+    --bs-btn-active-bg: var(--cor-primaria-clara);
+    --bs-btn-active-border-color: var(--cor-primaria-clara);
+}
